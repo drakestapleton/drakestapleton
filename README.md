@@ -1,6 +1,6 @@
 # Drake Stapleton
 
-Independent systems engineer in Springfield, Missouri. Chemist and industrial product engineer by day, everyday Aspie by wiring; everything on this GitHub account is independent personal R&D.
+Independent systems engineer in Springfield, Missouri. Chemist and industrial engineer by day, everyday Aspie by wiring; everything on this GitHub account is independent personal R&D.
 
 *Don't be a sheep. Be an Engineer.*
 
@@ -15,7 +15,7 @@ Independent systems engineer in Springfield, Missouri. Chemist and industrial pr
 
 - **Inspectable all the way down.** No black boxes. From a 408-byte seed to native machine code, every layer should be reproducible and auditable offline on hardware you own.
 - **Proofs need broken-model negative controls.** A test that cannot fail proves nothing. Every claim carries reproducible commands, exact hashes, and a blunt boundary between what is verified and what is `NOT_RUN` or not built yet.
-- **Fix root causes, not symptoms.** My background is in chemistry and industrial product engineering, where hiding a failure mode breaks a real production line. Ask the uncomfortable "why," poke the box until it breaks, and fix the compiler, kernel, or runtime directly instead of stacking brittle glue on top.
+- **Fix root causes, not symptoms.** My background is in chemistry and industrial engineering, where hiding a failure mode breaks a real production line. Ask the uncomfortable "why," poke the box until it breaks, and fix the compiler, kernel, or runtime directly instead of stacking brittle glue on top.
 - **Sovereign and zero-ask.** Intelligence and software you own, run on your own hardware, and can check yourself. Nothing for sale, no login walls, no cookies, no telemetry.
 - **Surgical, evidence-first collaboration.** Lead with a minimal reproducer, a clean diff, and exact test output rather than hype.
 - **Transparent AI-assisted workflow, zero lowered bars.** I direct coding agents alongside my own work across my MacBook and DGX Spark (documented at [aienos.com/engineer](https://www.aienos.com/engineer/)), and hold every line, human or agent, to the same bar: minimal diff, clean-room reproducer, negative control, and verified receipt.
