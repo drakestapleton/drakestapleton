@@ -4,6 +4,8 @@ Independent systems engineer in Springfield, Missouri. Chemist and industrial en
 
 *Don't be a sheep. Be an Engineer.*
 
+I build the [Omega programming language](https://interplane.io/omega/), [AienOS](https://www.aienos.com/) and [Interplane](https://interplane.io/). Start with the [compiler source and build instructions](https://github.com/drakestapleton/omega-mv#readme) or explore [my engineering projects](https://www.drakestapleton.com/).
+
 ## Specialties
 
 - **Bootstrapped compilers and native codegen:** Pure seeded [Omega](https://interplane.io/omega/) (`OM-2`), grown from a 408-byte seed to a self-hosting compiler targeting AArch64 Linux, Apple Silicon Mach-O, and x86-64 Linux, plus compiler IR and register-allocation work.
