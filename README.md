@@ -1,6 +1,6 @@
 # Drake Stapleton
 
-Independent systems engineer in Springfield, Missouri. Chemist and industrial engineer by day, everyday Aspie by wiring; everything on this GitHub account is independent personal R&D.
+Independent systems engineer in Springfield, Missouri. Chemist and industrial engineer by day, everyday Aspie by wiring; I build and ship the 100% Pure Seeded Omega computing stack, AienOS, and Interplane in the open.
 
 *Don't be a sheep. Be an Engineer.*
 
@@ -26,7 +26,7 @@ I build the [Omega programming language](https://interplane.io/omega/), [AienOS]
 
 | System | Focus | Source |
 | :--- | :--- | :--- |
-| **Omega (`omega-mv`)** | 408-byte seed to self-hosting native compiler and runtime | [Interplane](https://interplane.io/omega/) / [GitHub](https://github.com/drakestapleton/omega-mv) |
+| **Omega (`omega-mv`)** | Omega 1.5: 100% Pure Seeded Omega (408-byte seed to self-hosting 3-host compiler, Zero-CUDA GPU stack, 2,427 verified units) | [Interplane](https://interplane.io/omega/) / [GitHub](https://github.com/drakestapleton/omega-mv) |
 | **Omega Helix (`omega-helix`)** | Pure-Omega, Zero-CUDA Blackwell GB10 training and inference engine | [GitHub](https://github.com/drakestapleton/omega-helix) |
 | **Evidentia (`omega-evidentia`)** | Deductive proof kernel (`OMEV02`) and replayable verification receipts | [GitHub](https://github.com/drakestapleton/omega-evidentia) |
 | **Omega Principia (`omega-principia`)** | Proof-carrying mathematical discovery and silicon verification | [GitHub](https://github.com/drakestapleton/omega-principia) |
