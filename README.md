@@ -1,17 +1,17 @@
 # Drake Stapleton
 
-Independent systems engineer in Springfield, Missouri. Chemist and industrial engineer by day, everyday Aspie by wiring; I build and ship the 100% Pure Seeded Omega computing stack, AienOS, and Interplane in the open.
+Independent systems engineer in Springfield, Missouri. Chemist and industrial engineer by day, everyday Aspie by wiring; I build and ship the 100% Pure Seeded Omega computing stack, and AienOS in the open.
 
 *Don't be a sheep. Be an Engineer.*
 
-This work unlocks a single, inspectable software stack from a 408-byte seed to native CPU and direct GPU execution on hardware you own, with zero C compilers on the bootstrap path, zero telemetry, and MIT-licensed first-party Omega code. Start with the [Omegese portal and downloads (v2.1.0)](https://omegese.com/), grab the [standalone MIT compiler](https://github.com/drakestapleton/omega-compiler#readme), explore the [Omega workshop](https://github.com/drakestapleton/omega-mv#readme), or browse [AienOS](https://www.aienos.com/), [Interplane](https://interplane.io/), and [my engineering portfolio](https://www.drakestapleton.com/).
+This work unlocks a single, inspectable software stack from a 408-byte seed to native CPU and direct GPU execution on hardware you own, with zero C compilers on the bootstrap path, zero telemetry, and MIT-licensed first-party Omega code. Start with the [Omegese portal and downloads (v2.1.0)](https://omegese.com/), grab the [standalone MIT compiler](https://github.com/drakestapleton/omega-compiler#readme), explore the [Omega workshop](https://github.com/drakestapleton/omega-mv#readme), or browse [AienOS](https://www.aienos.com/), [GitHub](https://github.com/drakestapleton), and [my engineering portfolio](https://www.drakestapleton.com/).
 
 ## Specialties
 
 - **Bootstrapped compilers and multi-frontend codegen:** Pure seeded [Omega](https://omegese.com/) (`v2.1.0`, MIT-licensed), cold-bootstrapped from a 408-byte AArch64 seed (or 328-byte x86-64 seed) into one standalone self-hosting binary (`omc`) for Linux ARM64, Apple Silicon Mach-O, and Linux x86-64 / WSL 2. Accepts 24 built-in front-end modes (Omega/IR plus bounded fail-closed subsets of C, Python, Rust, Go, Zig, JavaScript, CUDA, and Lean) and runtime `--lang-spec` definitions, targeting 19 CPU, UEFI, portable, and GPU backends.
 - **Direct-to-silicon GPU drivers and ML runtimes:** Single-file Pure-Omega GPU drivers and direct 128-bit SM121 Blackwell SASS emission on NVIDIA DGX Spark GB10 (stock Ubuntu NVRM/UVM ioctls to GSP and opt-in userspace VFIO + ARM SMMUv3 with zero `nvidia.ko`), alongside `sm103` (B300), `sm90` (Hopper), AMD KFD (`gfx942`), Intel `drm/xe` (`Xe2`/`Xe3`), and zero-CUDA LLM training and inference in [omega-helix](https://github.com/drakestapleton/omega-helix).
 - **Formal verification and fail-closed auditing:** Proof-carrying code with [omega-evidentia](https://github.com/drakestapleton/omega-evidentia) (`OMEV02` zero-Lean Merkle-DAG proof kernel `evidentia_kernel_v2`, 3-axis empirical certificates, and an append-only re-validation ledger), [omega-inspector](https://github.com/drakestapleton/omega-inspector) (`<200 KiB` causal trace debugger, minimax poset bisector, static `.om` hazard scanner, and 672-byte `OMSC01` capsule verifier), mandatory broken-model negative controls (`neg_ctrl_*`), and floating-point accuracy fixes.
-- **Sovereign OS and zero-telemetry infrastructure:** [AienOS](https://www.aienos.com/) ([aienux](https://github.com/drakestapleton/aienux), Pure-Omega OS kernel and UEFI/NetBoot stack), [Interplane](https://interplane.io/) (independent forge, strand distribution, and [Library of Liberty](https://interplane.io/library/)), and zero-dependency Pure-Omega networking tools ([omega-edge](https://github.com/drakestapleton/omega-edge), [omega-exit](https://github.com/drakestapleton/omega-exit), [omtls](https://github.com/drakestapleton/omtls)).
+- **Sovereign OS and zero-telemetry infrastructure:** [AienOS](https://www.aienos.com/) ([aienux](https://github.com/drakestapleton/aienux), Pure-Omega OS kernel and UEFI/NetBoot stack), [GitHub](https://github.com/drakestapleton) (independent forge, strand distribution, and [Library of Liberty](https://github.com/drakestapleton/omega-principia)), and zero-dependency Pure-Omega networking tools ([omega-edge](https://github.com/drakestapleton/omega-edge), [omega-exit](https://github.com/drakestapleton/omega-exit), [omtls](https://github.com/drakestapleton/omtls)).
 
 ## Work Philosophy
 
@@ -27,12 +27,12 @@ This work unlocks a single, inspectable software stack from a 408-byte seed to n
 | System | Focus | Source |
 | :--- | :--- | :--- |
 | **Omega Compiler (`omega-compiler`)** | Omega `v2.1.0` (MIT): 408-byte AArch64 and 328-byte x86-64 seeds, standalone 3-host `omc` binary, and portable coding skills | [omegese.com](https://omegese.com/) / [GitHub](https://github.com/drakestapleton/omega-compiler) |
-| **Omega Workshop (`omega-mv`)** | Full Pure Seeded Omega 2.1 toolchain: 24 built-in modes + `--lang-spec`, 19 targets, 131 embedded `--build-app` apps, 4 `--build-os` profiles, and direct GB10 GSP/VFIO support | [Interplane](https://interplane.io/omega/) / [GitHub](https://github.com/drakestapleton/omega-mv) |
+| **Omega Workshop (`omega-mv`)** | Full Pure Seeded Omega 2.1 toolchain: 24 built-in modes + `--lang-spec`, 19 targets, 131 embedded `--build-app` apps, 4 `--build-os` profiles, and direct GB10 GSP/VFIO support | [GitHub](https://github.com/drakestapleton/omega-mv) |
 | **BigChongus 2 (`bigchongus-2`)** | Reproducible 10K-to-1B-line (57.44 GB) streaming scalar-Rust compiler benchmark on byte-identical source (`omc --mode rust --stream` alongside `rustc`), public dataset, Colab notebook, and ELF/negative-control receipts | [GitHub](https://github.com/drakestapleton/bigchongus-2) / [Dataset](https://huggingface.co/datasets/drakestapleton/bigchongus-billion-lines) |
 | **Omega Helix (`omega-helix`)** | Pure-Omega, zero-CUDA Blackwell GB10 LLM training and inference engine (`v1.1.0`), DNA specialist strands (`OLLMSP01`/`OLLMSP02`), and SM121 BF16/NVFP4 kernels | [GitHub](https://github.com/drakestapleton/omega-helix) |
 | **Evidentia (`omega-evidentia`)** | Pure-Omega `OMEV02` deductive proof kernel (`evidentia_kernel_v2`, zero-Lean Merkle-DAG replay), 3-axis empirical certificates, and append-only re-validation ledger | [GitHub](https://github.com/drakestapleton/omega-evidentia) |
 | **Omega Inspector (`omega-inspector`)** | `<200 KiB` Pure-Omega causal trace debugger, minimax poset bisector, static `.om` hazard scanner, 672-byte `OMSC01` proof-capsule verifier, and local HUD | [GitHub](https://github.com/drakestapleton/omega-inspector) |
-| **Omega Principia (`omega-principia`)** | Proof-carrying mathematical discovery and silicon verification portfolio (630 sealed papers, 644 tracked 672-byte `OMSC01` capsules, Zenodo DOIs) | [Library](https://interplane.io/library/) / [GitHub](https://github.com/drakestapleton/omega-principia) |
+| **Omega Principia (`omega-principia`)** | Proof-carrying mathematical discovery and silicon verification portfolio (630 sealed papers, 644 tracked 672-byte `OMSC01` capsules, Zenodo DOIs) | [Library](https://github.com/drakestapleton/omega-principia) / [GitHub](https://github.com/drakestapleton/omega-principia) |
 
 ## Scope and Honest Boundaries
 
@@ -49,7 +49,7 @@ This work unlocks a single, inspectable software stack from a 408-byte seed to n
 ## Links and Contact
 
 - **Omega Language and Downloads:** [omegese.com](https://omegese.com/)
-- **Forge and Distribution:** [interplane.io](https://interplane.io/) | [Library of Liberty](https://interplane.io/library/)
+- **Source and Distribution:** [github.com/drakestapleton](https://github.com/drakestapleton) | [Library of Liberty](https://github.com/drakestapleton/omega-principia)
 - **AienOS and Build Record:** [aienos.com](https://www.aienos.com/) | [aienos.com/engineer](https://www.aienos.com/engineer/)
 - **Personal Engineering Record:** [drakestapleton.com](https://www.drakestapleton.com/)
 - **Direct Contact:** [x.com/drakestapleton](https://x.com/drakestapleton) | `drake@aienos.com`
