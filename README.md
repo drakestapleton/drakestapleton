@@ -1,55 +1,82 @@
-# Drake Stapleton
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Copyright (c) 2026 Drake Stapleton -->
 
-Independent systems engineer in Springfield, Missouri. Chemist and industrial engineer by day, everyday Aspie by wiring; I build and ship the 100% Pure Seeded Omega computing stack, and AienOS in the open.
+<p align="center"><a href="hub/compiler.md"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/hero-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/hero.webp"><img src="hub/assets/hero.webp" width="100%" alt="The 408 bytes of the Omega seed, each one a blue cube, drift apart and gather into the letter Omega."></picture></a></p>
 
-*Don't be a sheep. Be an Engineer.*
+<h2 align="center">Own it: your hardware, every bit known.</h2>
 
-This work unlocks a single, inspectable software stack from a 408-byte seed to native CPU and direct GPU execution on hardware you own, with zero C compilers on the bootstrap path, zero telemetry, and MIT-licensed first-party Omega code. Start with the [Omegese portal and downloads (v2.1.0)](https://omegese.com/), grab the [standalone MIT compiler](https://github.com/drakestapleton/omega-compiler#readme), explore the [Omega workshop](https://github.com/drakestapleton/omega-mv#readme), or browse [AienOS](https://www.aienos.com/), [GitHub](https://github.com/drakestapleton), and [my engineering portfolio](https://www.drakestapleton.com/).
+<p align="center">Omega starts as <a href="https://github.com/drakestapleton/omega-compiler/blob/main/seed/rung0/seed0.hex">408 bytes written by hand</a>. Each cube is one of them.<br>Everything below grows from there.</p>
 
-## Specialties
+<p align="center"><b><a href="hub/compiler.md">Compiler</a> &nbsp;·&nbsp; <a href="hub/engines.md">Engines</a> &nbsp;·&nbsp; <a href="hub/blood.md">BLOOD</a> &nbsp;·&nbsp; <a href="hub/droids.md">Droids</a> &nbsp;·&nbsp; <a href="hub/strands.md">Strands</a></b></p>
 
-- **Bootstrapped compilers and multi-frontend codegen:** Pure seeded [Omega](https://omegese.com/) (`v2.1.0`, MIT-licensed), cold-bootstrapped from a 408-byte AArch64 seed (or 328-byte x86-64 seed) into one standalone self-hosting binary (`omc`) for Linux ARM64, Apple Silicon Mach-O, and Linux x86-64 / WSL 2. Accepts 24 built-in front-end modes (Omega/IR plus bounded fail-closed subsets of C, Python, Rust, Go, Zig, JavaScript, CUDA, and Lean) and runtime `--lang-spec` definitions, targeting 19 CPU, UEFI, portable, and GPU backends.
-- **Direct-to-silicon GPU drivers and ML runtimes:** Single-file Pure-Omega GPU drivers and direct 128-bit SM121 Blackwell SASS emission on NVIDIA DGX Spark GB10 (stock Ubuntu NVRM/UVM ioctls to GSP and opt-in userspace VFIO + ARM SMMUv3 with zero `nvidia.ko`), alongside `sm103` (B300), `sm90` (Hopper), AMD KFD (`gfx942`), Intel `drm/xe` (`Xe2`/`Xe3`), and zero-CUDA LLM training and inference in [omega-helix](https://github.com/drakestapleton/omega-helix).
-- **Formal verification and fail-closed auditing:** Proof-carrying code with [omega-evidentia](https://github.com/drakestapleton/omega-evidentia) (`OMEV02` zero-Lean Merkle-DAG proof kernel `evidentia_kernel_v2`, 3-axis empirical certificates, and an append-only re-validation ledger), [omega-inspector](https://github.com/drakestapleton/omega-inspector) (`<200 KiB` causal trace debugger, minimax poset bisector, static `.om` hazard scanner, and 672-byte `OMSC01` capsule verifier), mandatory broken-model negative controls (`neg_ctrl_*`), and floating-point accuracy fixes.
-- **Sovereign OS and zero-telemetry infrastructure:** [AienOS](https://www.aienos.com/) ([aienux](https://github.com/drakestapleton/aienux), Pure-Omega OS kernel and UEFI/NetBoot stack), [GitHub](https://github.com/drakestapleton) (independent forge, strand distribution, and [Library of Liberty](https://github.com/drakestapleton/omega-principia)), and zero-dependency Pure-Omega networking tools ([omega-edge](https://github.com/drakestapleton/omega-edge), [omega-exit](https://github.com/drakestapleton/omega-exit), [omtls](https://github.com/drakestapleton/omtls)).
+<br>
 
-## Work Philosophy
+<p align="center"><a href="hub/compiler.md"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/compiler-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/compiler.webp"><img src="hub/assets/compiler.webp" width="100%" alt="Compiler. Omega, written in Omegese. Lines 41704 to 41712 of omc.om write the first 64 bytes of a program, one line at a time."></picture></a></p>
 
-- **Inspectable all the way down.** No black boxes. From a 408-byte seed to native machine code, every layer stays reproducible and auditable offline on hardware you own.
-- **Proofs need broken-model negative controls.** A test that cannot fail proves nothing. Every claim carries reproducible commands, exact SHA-256 hashes, and a blunt boundary between what is verified and what is `NOT_RUN` or unfinished.
-- **Fix root causes directly.** My background is in chemistry and industrial engineering, where hiding a failure mode breaks a real production line. Ask the uncomfortable "why," poke the box until it breaks, and repair the compiler, kernel, or runtime directly.
-- **Sovereign and zero-ask.** Software and intelligence you own, run on your own hardware, and can verify yourself. Nothing for sale, no login walls, no cookies, no telemetry.
-- **Surgical, evidence-first collaboration.** Lead with a minimal reproducer, a clean diff, and exact test output.
-- **Transparent AI-assisted workflow, zero lowered bars.** I direct coding agents alongside my own work across my MacBook and DGX Spark (documented at [aienos.com/engineer](https://www.aienos.com/engineer/)), holding every line, human or agent, to the same bar: minimal diff, clean-room reproducer, negative control, and verified receipt.
+<p align="center">The real thing: lines 41704 to 41712 of <a href="https://github.com/drakestapleton/omega-compiler/blob/main/seed/omc/omc.om"><code>omc.om</code></a>, and the bytes they write.<br><b><a href="hub/compiler.md">Explore the compiler →</a></b> &nbsp;·&nbsp; <a href="https://omegese.com/compile/">Try it in your browser</a></p>
 
-## Active Systems (Verified on 2026-12-27)
+<br>
 
-| System | Focus | Source |
-| :--- | :--- | :--- |
-| **Omega Compiler (`omega-compiler`)** | Omega `v2.1.0` (MIT): 408-byte AArch64 and 328-byte x86-64 seeds, standalone 3-host `omc` binary, and portable coding skills | [omegese.com](https://omegese.com/) / [GitHub](https://github.com/drakestapleton/omega-compiler) |
-| **Omega Workshop (`omega-mv`)** | Full Pure Seeded Omega 2.1 toolchain: 24 built-in modes + `--lang-spec`, 19 targets, 131 embedded `--build-app` apps, 4 `--build-os` profiles, and direct GB10 GSP/VFIO support | [GitHub](https://github.com/drakestapleton/omega-mv) |
-| **BigChongus 2 (`bigchongus-2`)** | Reproducible 10K-to-1B-line (57.44 GB) streaming scalar-Rust compiler benchmark on byte-identical source (`omc --mode rust --stream` alongside `rustc`), public dataset, Colab notebook, and ELF/negative-control receipts | [GitHub](https://github.com/drakestapleton/bigchongus-2) / [Dataset](https://huggingface.co/datasets/drakestapleton/bigchongus-billion-lines) |
-| **Omega Helix (`omega-helix`)** | Pure-Omega, zero-CUDA Blackwell GB10 LLM training and inference engine (`v1.1.0`), DNA specialist strands (`OLLMSP01`/`OLLMSP02`), and SM121 BF16/NVFP4 kernels | [GitHub](https://github.com/drakestapleton/omega-helix) |
-| **Evidentia (`omega-evidentia`)** | Pure-Omega `OMEV02` deductive proof kernel (`evidentia_kernel_v2`, zero-Lean Merkle-DAG replay), 3-axis empirical certificates, and append-only re-validation ledger | [GitHub](https://github.com/drakestapleton/omega-evidentia) |
-| **Omega Inspector (`omega-inspector`)** | `<200 KiB` Pure-Omega causal trace debugger, minimax poset bisector, static `.om` hazard scanner, 672-byte `OMSC01` proof-capsule verifier, and local HUD | [GitHub](https://github.com/drakestapleton/omega-inspector) |
-| **Omega Principia (`omega-principia`)** | Proof-carrying mathematical discovery and silicon verification portfolio (630 sealed papers, 644 tracked 672-byte `OMSC01` capsules, Zenodo DOIs) | [Library](https://github.com/drakestapleton/omega-principia) / [GitHub](https://github.com/drakestapleton/omega-principia) |
+<p align="center"><a href="hub/engines.md"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/engines-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/engines.webp"><img src="hub/assets/engines.webp" width="100%" alt="Engines. The program that runs a model on your chip. Qwen 3.8, a 180B model, sits on omega-engine, 988 KB, on an NVIDIA GB10 chip. Asked for the capital of France, it answers Paris."></picture></a></p>
 
-## Scope and Honest Boundaries
+<p align="center">You ask. The engine works the chip. The model answers.<br><b><a href="hub/engines.md">Explore the engines →</a></b> &nbsp;·&nbsp; <a href="https://github.com/drakestapleton/omega-engine">Open omega-engine</a></p>
 
-- **Licensing:** First-party Omega source in `omega-compiler` and `omega-mv` (`v2.1.0`) is MIT-licensed; historical releases and third-party attributions remain recorded in `NOTICE`.
-- **Language subsets:** External front-end modes in `omc` (`--mode c|python|rust|go|zig|js|cuda|lean`) compile bounded fail-closed subsets, with exact syntax coverage and limits documented in [docs/COMPATIBILITY.md](https://github.com/drakestapleton/omega-mv/blob/main/docs/COMPATIBILITY.md).
-- **OS platform:** [AienOS](https://www.aienos.com/) (`aienux`) runs on Raspberry Pi 5 and Intel iMac UEFI, with DGX Spark bare-metal boot and encrypted storage in active development.
-- **Verification labels:** Physical hardware runs (`PHYSICAL`), cloud x86-64 runs (`CLOUD_X86_VM`), host-only checks (`HOST_VERIFIED`), and unrun paths (`NOT_RUN`) stay separated in each repository's receipts.
+<br>
 
-## Upstream Open Source
+<p align="center"><a href="hub/blood.md"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/blood-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/blood.webp"><img src="hub/assets/blood.webp" width="100%" alt="BLOOD. Talk to a model on the chip you own. Eight drops hop in turn: CUDA, AMD, Intel, Apple, ARM, x86, SPIR and WebGPU."></picture></a></p>
 
-- **Merged upstream fixes:** `nvdriver/nvdriver`, `vosen/ZLUDA`, `ml-explore/mlx`, `beehive-lab/TornadoVM`, `shanselman/gputaskman`, `CIRISAI/CIRISAgent`, `ashhart/TensorFold`, `chrispbsmolen/ca-tools`, `chungpulsar/sigmapulsar`, `justrach/firelang`, `CerebralCoding/refract`, `ParkerrDev/metal-lang`, and `ParkerrDev/language-index`.
-- **Active compiler, GPU, and math PRs:** `NVIDIA/cutlass`, `NVIDIA/cccl`, `NVIDIA/warp`, `NVIDIA/cuda-rust`, `intel/intel-graphics-compiler`, `ROCm/AMDMIGraphX`, `apache/tvm`, `openxla/xla`, `microsoft/onnxruntime`, `shibatch/sleef`, `tracel-ai/cubecl`, `vllm-project/vllm`, and `ggml-org/llama.cpp`.
+<p align="center"><a href="https://github.com/drakestapleton/cuda.blood/blob/main/media/omega_vs_blood.mp4"><img src="hub/assets/video-blood.webp" width="92%" alt="Video: 16 conversations at once on a MacBook Air M2, then eight agents answering live."></a></p>
 
-## Links and Contact
+<p align="center">16 conversations at once on a MacBook Air. <a href="https://github.com/drakestapleton/cuda.blood/blob/main/media/omega_vs_blood.mp4">Watch the full 38 seconds</a>.</p>
 
-- **Omega Language and Downloads:** [omegese.com](https://omegese.com/)
-- **Source and Distribution:** [github.com/drakestapleton](https://github.com/drakestapleton) | [Library of Liberty](https://github.com/drakestapleton/omega-principia)
-- **AienOS and Build Record:** [aienos.com](https://www.aienos.com/) | [aienos.com/engineer](https://www.aienos.com/engineer/)
-- **Personal Engineering Record:** [drakestapleton.com](https://www.drakestapleton.com/)
-- **Direct Contact:** [x.com/drakestapleton](https://x.com/drakestapleton) | `drake@aienos.com`
+<h3 align="center">Which chip do you have?</h3>
+
+<p align="center">
+<a href="https://github.com/drakestapleton/cuda.blood"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/blood-cuda-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/blood-cuda.webp"><img src="hub/assets/blood-cuda.webp" width="24%" alt="CUDA.blood: NVIDIA GPUs"></picture></a>
+<a href="https://github.com/drakestapleton/AMD.blood"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/blood-amd-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/blood-amd.webp"><img src="hub/assets/blood-amd.webp" width="24%" alt="AMD.blood: AMD GPUs"></picture></a>
+<a href="https://github.com/drakestapleton/Intel.blood"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/blood-intel-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/blood-intel.webp"><img src="hub/assets/blood-intel.webp" width="24%" alt="Intel.blood: Intel GPUs"></picture></a>
+<a href="https://github.com/drakestapleton/Apple.blood"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/blood-apple-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/blood-apple.webp"><img src="hub/assets/blood-apple.webp" width="24%" alt="Apple.blood: Apple Silicon"></picture></a>
+<a href="https://github.com/drakestapleton/ARM.blood"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/blood-arm-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/blood-arm.webp"><img src="hub/assets/blood-arm.webp" width="24%" alt="ARM.blood: 64-bit Arm processors"></picture></a>
+<a href="https://github.com/drakestapleton/x86.blood"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/blood-x86-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/blood-x86.webp"><img src="hub/assets/blood-x86.webp" width="24%" alt="x86.blood: x86-64 processors"></picture></a>
+<a href="https://github.com/drakestapleton/SPIR.blood"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/blood-spir-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/blood-spir.webp"><img src="hub/assets/blood-spir.webp" width="24%" alt="SPIR.blood: Vulkan and OpenCL"></picture></a>
+<a href="https://github.com/drakestapleton/WebGPU.blood"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/blood-webgpu-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/blood-webgpu.webp"><img src="hub/assets/blood-webgpu.webp" width="24%" alt="WebGPU.blood: your web browser"></picture></a>
+</p>
+
+<p align="center"><b><a href="hub/blood.md">Help me pick →</a></b></p>
+
+<br>
+
+<p align="center"><a href="hub/droids.md"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/droids-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/droids.webp"><img src="hub/assets/droids.webp" width="100%" alt="Droids. Small specialists that hand you a receipt. Six droids take turns: physics, math, checking, biology, evidence and challenge."></picture></a></p>
+
+<p align="center"><b><a href="hub/droids.md">Meet the droids →</a></b> &nbsp;·&nbsp; <a href="https://github.com/drakestapleton/omega-droids/tree/main/receipts">Read their receipts</a></p>
+
+<br>
+
+<p align="center"><a href="hub/strands.md"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/strands-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/strands.webp"><img src="hub/assets/strands.webp" width="100%" alt="Strands. Clip a new skill onto a model. Nine strands light up in turn on a double helix."></picture></a></p>
+
+<p align="center"><b><a href="hub/strands.md">Browse the strands →</a></b></p>
+
+<br>
+
+<p align="center"><a href="https://github.com/drakestapleton/omega-mv/commits/main"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/history-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/history.webp"><img src="hub/assets/history.webp" width="100%" alt="Built in the open. One tower for each day from September 26 to January 1, 7,264 commits in all."></picture></a></p>
+
+<p align="center">One tower for each day of <a href="https://github.com/drakestapleton/omega-mv">omega-mv</a>. The taller the tower, the more commits that day.</p>
+
+<p align="center"><a href="https://github.com/drakestapleton/omega-mv/blob/main/examples/spark/blood-vs-omega/race.mp4"><img src="hub/assets/video-race.webp" width="92%" alt="Video: Omega and Blood each build the same 250,000-line file on a DGX Spark, in real time."></a></p>
+
+<p align="center">One 250,000-line file, two compilers, real time. <a href="https://github.com/drakestapleton/omega-mv/blob/main/examples/spark/blood-vs-omega/race.mp4">Watch the race</a>.</p>
+
+## The people around it
+
+| | |
+| --- | --- |
+| **Building with Omega** | [OmegaPulsar](https://github.com/chungpulsar/omega-pulsar), an image and video studio for your own machine. The same project wrote [Omega's first RTX 4090 code](https://github.com/drakestapleton/omega-mv/commit/114d1bac8). |
+| **Work we build on** | [blood.cpp](https://github.com/Heman10x-NGU/blood.cpp) by Hemant Kumar, the [Blood language](https://github.com/anomalyco/blood), Arboris by Adam Pippert and BearSSL by Thomas Pornin. [Full credits](https://github.com/drakestapleton/omega-mv/blob/main/NOTICE) |
+| **Giving back** | [97 pull requests merged](https://github.com/search?q=author%3Adrakestapleton+is%3Apr+is%3Amerged+-user%3Adrakestapleton&type=pullrequests) in 18 other projects, as of January 1, 2027. Among them: [MLX](https://github.com/ml-explore/mlx/pull/5182), [ZLUDA](https://github.com/vosen/ZLUDA/pull/718), [nvdriver](https://github.com/nvdriver/nvdriver/pull/1779), [TornadoVM](https://github.com/beehive-lab/TornadoVM/pull/1494) and [WebAssembly's wabt](https://github.com/WebAssembly/wabt/pull/2991). |
+| **Your turn** | [Rebuild the compiler from its seed](https://github.com/drakestapleton/omega-seed-challenge) and post your result. |
+
+<br>
+
+<p align="center"><b><a href="https://github.com/drakestapleton?tab=repositories">All repositories</a></b> &nbsp;·&nbsp; <a href="https://omegese.com/">Omegese</a> &nbsp;·&nbsp; <a href="https://www.aienos.com/">AienOS</a> &nbsp;·&nbsp; <a href="hub/about.md">About Drake</a> &nbsp;·&nbsp; <a href="https://x.com/drakestapleton">X</a></p>
+
+<p align="center"><i>Don't be a sheep. Be an Engineer.</i></p>

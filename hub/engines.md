@@ -1,0 +1,41 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Copyright (c) 2026 Drake Stapleton -->
+
+<p align="center"><a href="../README.md">Home</a> &nbsp;·&nbsp; <a href="compiler.md">Compiler</a> &nbsp;·&nbsp; <b>Engines</b> &nbsp;·&nbsp; <a href="blood.md">BLOOD</a> &nbsp;·&nbsp; <a href="droids.md">Droids</a> &nbsp;·&nbsp; <a href="strands.md">Strands</a></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/engines-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/engines.webp"><img src="assets/engines.webp" width="100%" alt="Engines. The program that runs a model on your chip. Qwen 3.8, a 180B model, sits on omega-engine, 988 KB, on an NVIDIA GB10 chip. Asked for the capital of France, it answers Paris."></picture></p>
+
+**An engine is the program between a model and a chip.** It loads the model, drives the hardware and hands you the answer. In the picture, `omega-engine` runs Qwen 3.8 Flash Next on an NVIDIA DGX Spark, and the answer is the one it gave in [its recorded run](https://github.com/drakestapleton/omega-engine#2-live-quiet-dgx-spark-gb10-silicon-verification).
+
+**[Open omega-engine →](https://github.com/drakestapleton/omega-engine)**
+
+### Pick an engine
+
+| Engine | What it does |
+| --- | --- |
+| [omega-engine](https://github.com/drakestapleton/omega-engine) | Serves models on NVIDIA GB10 from one 988 KB program |
+| [omega-helix](https://github.com/drakestapleton/omega-helix) | Trains models, serves them, and makes [strands](strands.md) |
+| [omega-nano](https://github.com/drakestapleton/omega-nano) | Runs small 4-bit models from a 54 KiB program |
+| [omega-llamacpp](https://github.com/drakestapleton/omega-llamacpp) | Adds Omega's math to llama.cpp |
+| [BLOOD](blood.md) | One repository for each kind of chip |
+
+<details>
+<summary><b>More from the engine room</b></summary>
+
+| Open | For |
+| --- | --- |
+| [omega-amd](https://github.com/drakestapleton/omega-amd) | AMD GPUs |
+| [omega-intel](https://github.com/drakestapleton/omega-intel) | Intel GPUs |
+| [omega-spirv](https://github.com/drakestapleton/omega-spirv) | Vulkan and OpenCL |
+| [omega-cpu-arm](https://github.com/drakestapleton/omega-cpu-arm) | Arm processors |
+| [omega-cpu-x86](https://github.com/drakestapleton/omega-cpu-x86) | x86-64 processors |
+| [omega-pytorch](https://github.com/drakestapleton/omega-pytorch) | PyTorch |
+| [omega-tensorfold](https://github.com/drakestapleton/omega-tensorfold) | TensorFold |
+| [omega-sm121-encoder](https://github.com/drakestapleton/omega-sm121-encoder) | Writing NVIDIA GB10 instructions directly |
+| [omega-kernel-forge](https://github.com/drakestapleton/omega-kernel-forge) | Hand-tuned GPU kernels |
+
+</details>
+
+---
+
+<p align="center">Find your chip and talk to a model.<br><b><a href="blood.md">Next: BLOOD →</a></b></p>
