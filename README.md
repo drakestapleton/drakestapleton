@@ -23,6 +23,12 @@
 
 <br>
 
+<p align="center"><a href="hub/engines.md#first-answer"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/first-answer-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/first-answer.webp"><img src="hub/assets/first-answer.webp" width="100%" alt="First answer. Qwen 3.6, a 35B model, on a DGX Spark. From starting the program to its first answer: Omega 30.9 seconds, SGLang 287.2 seconds, vLLM 385.1 seconds. Shorter is better."></picture></a></p>
+
+<p align="center">Same model, same machine, December 22, 2026. Omega's files were already in memory.<br>Once all three are running, SGLang is a little quicker.<br><b><a href="hub/engines.md#first-answer">See the whole test →</a></b> &nbsp;·&nbsp; <a href="hub/engines.md#32-at-once">32 conversations at once</a></p>
+
+<br>
+
 <p align="center"><a href="hub/blood.md"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/blood-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/blood.webp"><img src="hub/assets/blood.webp" width="100%" alt="BLOOD. Talk to a model on the chip you own. Eight drops hop in turn: CUDA, AMD, Intel, Apple, ARM, x86, SPIR and WebGPU."></picture></a></p>
 
 <p align="center"><a href="https://github.com/drakestapleton/cuda.blood/blob/main/media/omega_vs_blood.mp4"><img src="hub/assets/video-blood.webp" width="92%" alt="Video: 16 conversations at once on a MacBook Air M2, then eight agents answering live."></a></p>
@@ -66,6 +72,17 @@
 
 <p align="center">One 250,000-line file, two compilers, real time. <a href="https://github.com/drakestapleton/omega-mv/blob/main/examples/spark/blood-vs-omega/race.mp4">Watch the race</a>.</p>
 
+<br>
+
+<p align="center"><a href="https://github.com/drakestapleton/bowerbird"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/workshop-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/workshop.webp"><img src="hub/assets/workshop.webp" width="100%" alt="Workshop. More things built in Omega. Four screens take turns: a house by a pond made from eight lines of words, a 3D maze game, the Bowerbird studio and a falling blocks game."></picture></a></p>
+
+| Open | What it is |
+| --- | --- |
+| [Bowerbird](https://github.com/drakestapleton/bowerbird) | A studio for 3D scenes, films, pictures and music. [Eight lines of plain words](https://github.com/drakestapleton/bowerbird#a-few-words-make-a-scene) made the house by the pond. |
+| [omega-arcade](https://github.com/drakestapleton/omega-arcade) | Three small games, each under 50 KiB. For now they play themselves and save the pictures. There is no window or keyboard control yet. |
+| [omega-edge](https://github.com/drakestapleton/omega-edge) | A web server for a Raspberry Pi 5. It answered 397,513 requests in a two-minute test with no errors. |
+| [omega-telepathy](https://github.com/drakestapleton/omega-telepathy) | Lets a DGX Spark, a Raspberry Pi and a MacBook share memory over a network cable. |
+
 ## The people around it
 
 | | |
@@ -74,6 +91,13 @@
 | **Work we build on** | [blood.cpp](https://github.com/Heman10x-NGU/blood.cpp) by Hemant Kumar, the [Blood language](https://github.com/anomalyco/blood), Arboris by Adam Pippert and BearSSL by Thomas Pornin. [Full credits](https://github.com/drakestapleton/omega-mv/blob/main/NOTICE) |
 | **Giving back** | [97 pull requests merged](https://github.com/search?q=author%3Adrakestapleton+is%3Apr+is%3Amerged+-user%3Adrakestapleton&type=pullrequests) in 18 other projects, as of January 1, 2027. Among them: [MLX](https://github.com/ml-explore/mlx/pull/5182), [ZLUDA](https://github.com/vosen/ZLUDA/pull/718), [nvdriver](https://github.com/nvdriver/nvdriver/pull/1779), [TornadoVM](https://github.com/beehive-lab/TornadoVM/pull/1494) and [WebAssembly's wabt](https://github.com/WebAssembly/wabt/pull/2991). |
 | **Your turn** | [Rebuild the compiler from its seed](https://github.com/drakestapleton/omega-seed-challenge) and post your result. |
+| **Never written code?** | Start at [Open Humanity](https://openhumanity.io/), or [try Omega in your browser](https://omegese.com/compile/). |
+
+<br>
+
+<p align="center"><a href="hub/foundation.md"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/foundation-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/foundation.webp"><img src="hub/assets/foundation.webp" width="100%" alt="The Omegese Foundation. Being set up. Articles filed in Missouri on January 1, 2027. Stone blocks stack up and a blue Omega block lands on top."></picture></a></p>
+
+<p align="center">"Ordinary people, including those who don't code, get their chance with AI."<br>Its articles were filed in Missouri on January 1, 2027. Federal tax-exempt status is not established.<br><b><a href="hub/foundation.md">Where it stands →</a></b> &nbsp;·&nbsp; <a href="https://github.com/Omegese">Omegese on GitHub</a></p>
 
 <br>
 
