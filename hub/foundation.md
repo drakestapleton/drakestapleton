@@ -20,10 +20,10 @@
 | Open | For |
 | --- | --- |
 | [Open Humanity](https://openhumanity.io/) | Starting from an idea, with no coding |
-| [Omega in your browser](https://omegese.com/compile/) | Trying the language with nothing to install |
+| [Omega in your browser](https://omegese.com/compile/) | Trying Omega in your browser, with nothing to install |
 | [Learn](https://omegese.com/learn/) | Omegese in five minutes |
 | [Get involved](https://omegese.com/get-involved/) | Building Omega with me |
-| [Omegese on GitHub](https://github.com/Omegese) | The Foundation's own page, and its first public code |
+| [Omegese on GitHub](https://github.com/Omegese) | The Foundation's GitHub page. It also hosts a public copy of Omegese code, under the original license and copyright notice. |
 
 These are Drake Stapleton's projects. They are open now, whatever stage the Foundation is at.
 
