@@ -3,7 +3,7 @@
 
 <p align="center"><a href="hub/compiler.md"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/hero-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/hero.webp"><img src="hub/assets/hero.webp" width="100%" alt="The 408 bytes of the Omega seed, each one a blue cube, drift apart and gather into the letter Omega."></picture></a></p>
 
-<h2 align="center">Own it: your hardware, every bit known.</h2>
+<h2 align="center">Intelligence should be owned, not rented. Byte for byte.</h2>
 
 <p align="center">Omega starts as <a href="https://github.com/drakestapleton/omega-compiler/blob/main/seed/rung0/seed0.hex">408 bytes written by hand</a>. Each cube is one of them.<br>Everything below grows from there.</p>
 
