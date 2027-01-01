@@ -36,7 +36,7 @@
 
 </details>
 
-### First answer
+### How fast does it start?
 
 <p align="center"><a href="https://github.com/drakestapleton/omega-mv/blob/main/docs/evidence/spark-gb10-energy-v2-20261222/RECEIPT.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/first-answer-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/first-answer.webp"><img src="assets/first-answer.webp" width="100%" alt="First answer. Qwen 3.6, a 35B model, on a DGX Spark. From starting the program to its first answer: Omega 30.9 seconds, SGLang 287.2 seconds, vLLM 385.1 seconds. Shorter is better."></picture></a></p>
 
@@ -51,19 +51,19 @@ Start the program, hand it a long document and a question, and wait. That is wha
 
 Once all three are running, SGLang is a little quicker and uses less graphics board energy. Omega's lead is in getting started.
 
-Omega also had the model's files already in memory from an earlier run, and the record does not say whether the others did. In [a November test](https://github.com/drakestapleton/omega-qwen36-35b#readme) of the same model, Omega was ready in 22 seconds that way and 57 seconds reading from disk. vLLM took about 368 seconds either way, and SGLang 307 and 318.
+Omega also had the model's files already in memory, and the record does not say whether the others did. In [a November test](https://github.com/drakestapleton/omega-qwen36-35b#readme) of the same model, Omega was ready in 22 seconds that way and 57 seconds reading from disk. vLLM took about 368 seconds either way, and SGLang 307 and 318.
 
 **[Read the full record →](https://github.com/drakestapleton/omega-mv/blob/main/docs/evidence/spark-gb10-energy-v2-20261222/RECEIPT.md)**
 
-### 32 at once
+### How many can it answer at once?
 
 <p align="center"><a href="https://github.com/drakestapleton/omega-engine#2-live-quiet-dgx-spark-gb10-silicon-verification"><picture><source media="(prefers-color-scheme: light)" srcset="assets/together-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/together.webp"><img src="assets/together.webp" width="100%" alt="32 at once. One engine, one DGX Spark. 32 blocks each ask for the capital of France, and row by row all 32 turn white and answer Paris."></picture></a></p>
 
-One DGX Spark, one 180B model, 32 people asking at the same moment. `omega-engine` works through them eight at a time. Over the whole test it answered 74 of 74 requests with no errors, and every answer was Paris.
+One DGX Spark, one 180B model, 32 questions at the same moment. `omega-engine` works through them eight at a time. Over the whole test it answered 74 of 74 requests with no errors, and every answer was Paris.
 
-Sharing has a price. One person alone gets about 19 tokens a second, and a token is a piece of a word. All 32 together share about 16, so that last group took 55 seconds to finish. Measured November 25, 2026. [See the table](https://github.com/drakestapleton/omega-engine#2-live-quiet-dgx-spark-gb10-silicon-verification)
+Sharing has a price. One conversation alone gets about 19 tokens a second, and a token is a piece of a word. All 32 together share about 16, so that last group took 55 seconds to finish. Measured November 25, 2026. [See the table](https://github.com/drakestapleton/omega-engine#2-live-quiet-dgx-spark-gb10-silicon-verification)
 
-### The whole program
+### How big is it?
 
 <p align="center"><a href="blood.md"><picture><source media="(prefers-color-scheme: light)" srcset="assets/sizes-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/sizes.webp"><img src="assets/sizes.webp" width="100%" alt="The whole program. Five engines, each one a small file: WebGPU 51,114 bytes, ARM 105,228, x86 127,136, Apple 330,432, and omega-engine 988 KB."></picture></a></p>
 
@@ -79,7 +79,7 @@ Each cube's volume matches its file. That one file reads the model, drives the c
 
 The first four were built and measured on January 1, 2027. You still need your chip's normal driver, or a browser for WebGPU. [AMD.blood](https://github.com/drakestapleton/AMD.blood) is a 1.01 MB program with 35 small chip files beside it.
 
-### Models it has run
+### Models they have run
 
 | Model | On | Speed | Measured |
 | --- | --- | --- | --- |

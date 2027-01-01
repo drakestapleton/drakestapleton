@@ -23,9 +23,9 @@
 
 <br>
 
-<p align="center"><a href="hub/engines.md#first-answer"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/first-answer-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/first-answer.webp"><img src="hub/assets/first-answer.webp" width="100%" alt="First answer. Qwen 3.6, a 35B model, on a DGX Spark. From starting the program to its first answer: Omega 30.9 seconds, SGLang 287.2 seconds, vLLM 385.1 seconds. Shorter is better."></picture></a></p>
+<p align="center"><a href="hub/engines.md#how-fast-does-it-start"><picture><source media="(prefers-color-scheme: light)" srcset="hub/assets/first-answer-light.webp"><source media="(prefers-color-scheme: dark)" srcset="hub/assets/first-answer.webp"><img src="hub/assets/first-answer.webp" width="100%" alt="First answer. Qwen 3.6, a 35B model, on a DGX Spark. From starting the program to its first answer: Omega 30.9 seconds, SGLang 287.2 seconds, vLLM 385.1 seconds. Shorter is better."></picture></a></p>
 
-<p align="center">Same model, same machine, December 22, 2026. Omega's files were already in memory.<br>Once all three are running, SGLang is a little quicker.<br><b><a href="hub/engines.md#first-answer">See the whole test →</a></b> &nbsp;·&nbsp; <a href="hub/engines.md#32-at-once">32 conversations at once</a></p>
+<p align="center">Same model, same machine, December 22, 2026. Omega's files were already in memory.<br>Once all three are running, SGLang is a little quicker.<br><b><a href="hub/engines.md#how-fast-does-it-start">See the whole test →</a></b> &nbsp;·&nbsp; <a href="hub/engines.md#how-many-can-it-answer-at-once">32 conversations at once</a></p>
 
 <br>
 
